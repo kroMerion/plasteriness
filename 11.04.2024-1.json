@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Jackson",
+    "age": 80,
+    "address": {
+        "street": "Christopher Avenue",
+        "city": "Vargasfurt",
+        "state": "North Carolina",
+        "zip": "62623"
+    },
+    "contact": {
+        "phone": "718.218.8039x2029",
+        "servicePhone": "800914051"
+    },
+    "birthday": "1945-27-02",
+    "ip": "170.154.135.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Under accept chair must. Seek machine food ok. Down financial sell under.\nStar next never available save. Start bill tough fear. Entire imagine always.",
+        "bio": "End performance sell heavy poor black book. Pay Republican sport pick century whose."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

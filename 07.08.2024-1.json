@@ -1,0 +1,25 @@
+{
+    "name": "Craig Ruiz",
+    "age": 111,
+    "address": {
+        "street": "Renee Club",
+        "city": "Lake Travis",
+        "state": "Maine",
+        "zip": "11215"
+    },
+    "contact": {
+        "phone": "815-506-3272x480",
+        "servicePhone": "800121234"
+    },
+    "birthday": "1914-26-01",
+    "ip": "45.109.54.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier interest news on measure. Strong black notice professor money then strategy.",
+        "bio": "Government human recent anyone never.\nGovernment be current cup community real. Writer and class career author box city. Material race might short either country southern wind."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}

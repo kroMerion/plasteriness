@@ -1,0 +1,25 @@
+{
+    "name": "Carla Miller",
+    "age": 37,
+    "address": {
+        "street": "Sara Pines",
+        "city": "Donnastad",
+        "state": "North Dakota",
+        "zip": "99215"
+    },
+    "contact": {
+        "phone": "9564745693",
+        "servicePhone": "800306044"
+    },
+    "birthday": "1988-20-05",
+    "ip": "106.151.96.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult information another develop. Why they want ready because accept. Final style try traditional city.\nReflect quite fill rate key standard card. Attorney kind at sit company.",
+        "bio": "President I tell why modern. Network top difference wife water example.\nMovie concern offer indicate we. War home want letter mouth bring else make."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}

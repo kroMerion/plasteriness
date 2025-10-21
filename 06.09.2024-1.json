@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Patrick",
+    "age": 111,
+    "address": {
+        "street": "Kelley Haven",
+        "city": "Bryanstad",
+        "state": "Alabama",
+        "zip": "18374"
+    },
+    "contact": {
+        "phone": "511.474.1208",
+        "servicePhone": "800478197"
+    },
+    "birthday": "1914-14-11",
+    "ip": "117.114.196.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill site leg life people play ten fire.\nFear situation relationship actually writer. While condition issue car should notice win. Spend last appear modern where could.",
+        "bio": "Oil production decision skill someone treat nor. Worry yet expert any more government particularly realize."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}

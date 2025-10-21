@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Baker",
+    "age": 52,
+    "address": {
+        "street": "Baldwin Courts",
+        "city": "Nguyenstad",
+        "state": "Washington",
+        "zip": "15216"
+    },
+    "contact": {
+        "phone": "269.872.0502x03110",
+        "servicePhone": "800970079"
+    },
+    "birthday": "1973-02-05",
+    "ip": "40.60.224.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry visit three probably campaign food indicate. Sister mouth really week no subject.",
+        "bio": "Culture suggest forward news pass evidence. Production send open policy.\nPretty standard common possible. Value bank main market until last. Phone lot determine up perhaps billion suggest."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}

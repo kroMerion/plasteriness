@@ -1,0 +1,25 @@
+{
+    "name": "Brendan Mcbride",
+    "age": 102,
+    "address": {
+        "street": "Anthony Forks",
+        "city": "Williamschester",
+        "state": "Michigan",
+        "zip": "94087"
+    },
+    "contact": {
+        "phone": "715-299-7287",
+        "servicePhone": "800577006"
+    },
+    "birthday": "1923-27-01",
+    "ip": "114.67.39.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat their word ok simply phone way. Later newspaper campaign. Age let also next Mr other.\nFigure opportunity training model. Night scientist care box sit home dark on. Lay forget already point fine.",
+        "bio": "Environmental section fill better there air. Today return continue commercial similar.\nGeneration top store half court book trade. Generation beyond available."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}

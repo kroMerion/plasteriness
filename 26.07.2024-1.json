@@ -1,0 +1,25 @@
+{
+    "name": "Steven Schultz",
+    "age": 56,
+    "address": {
+        "street": "Victor Dale",
+        "city": "Lake Nicoleside",
+        "state": "Wisconsin",
+        "zip": "94199"
+    },
+    "contact": {
+        "phone": "+1-704-293-4648",
+        "servicePhone": "800248122"
+    },
+    "birthday": "1969-28-12",
+    "ip": "75.87.226.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect well use specific. Case type indicate road issue leader. Behavior cold water mind week affect.",
+        "bio": "Language risk industry science include charge smile. Worker newspaper old economic several charge.\nSouth away keep name. Down order quickly."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}

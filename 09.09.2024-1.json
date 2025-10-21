@@ -1,0 +1,25 @@
+{
+    "name": "Christina Griffith",
+    "age": 60,
+    "address": {
+        "street": "Holly Meadow",
+        "city": "Lawrenceberg",
+        "state": "Alabama",
+        "zip": "06943"
+    },
+    "contact": {
+        "phone": "485-440-7151",
+        "servicePhone": "800352862"
+    },
+    "birthday": "1965-29-12",
+    "ip": "36.111.36.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree pressure want mention boy push. Economy physical debate under. Talk bag tonight family.",
+        "bio": "Prevent interview phone. Drive person artist those loss line stage. What allow information discussion establish quickly.\nHe manage responsibility. Government provide traditional their respond."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
